@@ -2,8 +2,8 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fcf7ec;color:#182e49;font:15px/1.62 "PingFang SC","Microsoft Yahei",system-ui,sans-serif;font-variant-numeric:tabular-nums}button,input,select,textarea{font:inherit;color:inherit}button,select,a{cursor:pointer}button,a.btn{border:1px solid #dfd5bf;background:#fffdf7;border-radius:8px;padding:7px 12px;line-height:1.55;text-decoration:none;display:inline-block}button:hover,a.btn:hover{border-color:#245a97}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e8a541;outline-offset:2px}button.on,button.primary,a.primary{color:white;background:#224e86;border-color:#224e86}a{color:#23558b;text-underline-offset:3px}main{max-width:1030px;margin:auto;padding:20px clamp(12px,3.3vw,36px) 32px}.storynav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1,h2{font-size:clamp(23px,3.9vw,36px);letter-spacing:-.04em;line-height:1.3;font-weight:900}h3{font-size:17px}p{margin:9px 0}strong,b{font-weight:800}.muted,small,.hint{color:#475f76;font-size:13px}.storynav{margin:0 0 10px}.storynav b{font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font-size:14px;padding:6px 11px;border-radius:20px}.sheet{background:#fffdf7;border-radius:17px;border:1px solid #e1d7c1;overflow:hidden}.maptools{padding:13px 15px 10px}.legend{font-size:13px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}.legend i{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:4px}.maparea{background:#fffaf0;position:relative;border-block:1px solid #e9deca}.maparea svg{width:100%;display:block;max-height:590px;touch-action:pan-y pinch-zoom;user-select:none}.zoom{position:absolute;right:9px;top:9px;display:grid;gap:4px}.zoom button{padding:3px 8px;font-size:17px;font-weight:800}.zoom button:last-child{font-size:12px;height:31px}.maplabel{font-size:16px;font-weight:800;paint-order:stroke;stroke:#fffaf0;stroke-width:5px;stroke-linejoin:round;pointer-events:none;fill:#233956}.tip{position:absolute;pointer-events:none;background:#162e4b;color:white;padding:8px 12px;font-size:13px;width:max-content;max-width:calc(100% - 12px);line-height:1.65;border-radius:8px;box-shadow:0 2px 8px #182e4930;z-index:3}.strip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:15px 18px;background:#f6f6df}.strip strong{font-size:clamp(16px,2.6vw,21px)}.strip p{margin:3px 0;font-size:14px}.note{font-size:13px;padding:2px 0 6px;color:#455d72}section{scroll-margin:12px}.divider{height:3px;margin:28px 0 23px;background:linear-gradient(to right,#84a6cf 0 36%,#b5c879 36% 68%,#eab969 68%)}.form{padding:clamp(12px,2.5vw,24px);margin-top:14px;overflow:visible}.stations{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:9px;margin:12px 0}.field{min-width:0;position:relative}label,.label{display:block;font-size:14px;font-weight:750}input,select{font-size:16px;border:1px solid #c5b99e;border-radius:7px;background:white;width:100%;padding:10px 11px;min-height:43px;margin-top:5px}select{padding:8px}.swap{font-size:19px;min-height:45px}.list{position:absolute;top:100%;background:white;width:max(100%,180px);border-radius:9px;box-shadow:0 5px 18px #1233;z-index:6;max-height:226px;overflow:auto}.field:last-child .list{right:0}.list button{width:100%;text-align:left;border:none;border-radius:0;font-size:14px;display:flex;justify-content:space-between;gap:6px}.list button:hover,.list button.sel{background:#fcf7ec}.amount{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;align-items:end;gap:15px;margin:15px 0}.amount .chips{align-self:center;margin-top:20px}.amount input{font-size:19px;font-weight:bold;padding:5px 10px}.amount .chips button{padding:5px 10px;font-size:13px}.mode{margin:0 0 10px}.mode button{font-size:13px}.banner{background:#193f6e;color:white;padding:20px 19px;border-radius:12px;margin:14px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:11px;flex-wrap:wrap}.banner span,.banner small{color:#e1edfb}.banner b{font-size:20px;display:block;color:#f3ecaa}.big{font-weight:900;font-size:clamp(30px,5vw,44px);letter-spacing:-1px;line-height:1.2}.bill{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bill div{background:#f7efd9;padding:12px;border-radius:9px}.bill strong{display:block;font-size:22px}.bill span{font-size:14px}.warn{background:#fff2d8;color:#754819;border-radius:7px;font-size:13px;padding:9px 12px}details{font-size:14px;padding:11px 0;border-top:1px solid #c4d2df}summary{cursor:pointer;font-weight:750}details p{margin:8px 0}footer{font-size:13px;max-width:1030px;margin:0 auto;padding:18px clamp(12px,3.3vw,36px) 32px;overflow-wrap:anywhere}#fulltext{width:100%;height:160px}[hidden]{display:none!important}#mapmessage{font-size:13px;max-width:660px;margin:6px 0 0}#choice{font-size:14px}#routeInfo{font-weight:700}#kmline{max-width:530px}.statKey{font-size:14px;font-weight:bold;color:#225487}.footnote{margin:12px 0}
 @media(max-width:570px){main{padding-top:14px}.maptools{padding:11px}.legend{gap:9px;font-size:12px}.maplabel{font-size:22px}.zoom{right:4px;top:4px}.zoom button{padding:1px 7px}.strip{padding:12px}.chips button{font-size:13px;padding:6px 9px}.stations{gap:5px}.stations input{font-size:16px;padding:9px 6px}.swap{padding:6px 8px}.amount{gap:9px;grid-template-columns:108px 1fr}.amount .chips{margin-top:15px;gap:5px}.bill div{padding:8px}.bill strong{font-size:19px}.bill span,.bill small{font-size:12px}.banner{padding:15px}.banner b{font-size:18px}.maparea svg{min-height:220px}.zoom{top:auto;bottom:28%}#go{width:100%;text-align:center}}@media(max-width:395px){.stations{grid-template-columns:1fr}.swap{position:absolute;right:27px;margin-bottom:66px;z-index:2;font-size:13px;min-height:24px;padding:1px 10px}.field:last-child .list{right:auto}.list{max-width:100%}}
-#map,#calc{scroll-margin-top:16px}#calc{margin-top:clamp(25px,4vw,46px)}.backline{display:flex;justify-content:flex-end;margin-top:10px}.backline a{font-size:14px;text-decoration:none;font-weight:650;padding:6px 3px}.backline a:hover{text-decoration:underline}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}#mapmessage{max-width:none;line-height:1.7}#any{font-weight:650}#activeRoute{display:flex;align-items:baseline;gap:3px 24px;flex-wrap:wrap;margin:5px 0 1px;font-size:14px}#activeRoute strong{color:#193f6e;overflow-wrap:anywhere}#calc{outline:none}#picked p b{white-space:nowrap}#result small{display:block}.canva{position:relative;overflow:hidden;overflow:clip;width:100%;margin:auto;isolation:isolate;background:#fcf7ec}.canva iframe{position:absolute;border:0;display:block;left:0;width:100%;margin:0;padding:0}body{background:#fcf7ec}#home{padding-block:clamp(18px,2.4vw,36px) clamp(18px,4vw,48px)}#map{scroll-margin-top:18px}</style><style>body{overflow-x:hidden}#hearing{background:#fcf7ec;scroll-margin-top:clamp(42px,8vw,92px)}#rest{background:#fcf7ec}.canva iframe{border:none}.canva{line-height:0}#home{padding-block:clamp(12px,1.5vw,22px)}</style><style>.chapter-links a{display:block;position:absolute;width:28.5%;height:1.65%;border-radius:6px;z-index:2;touch-action:manipulation}.chapter-links a:is(:hover,:focus-visible){outline:2px solid #556a35;background:#879b4622}.chapter{position:absolute;left:0;display:block;height:1px;width:1px;pointer-events:none;outline:none}.canva{overflow:clip}#hearing{padding:clamp(6px,1vw,14px) 0}html:has(.chapter:target){scroll-behavior:auto}</style></head><body>
-<div id="opening" class="canva" style="aspect-ratio:1366/7614"><iframe title="一张地铁票背后的故事 · 开篇与票价比较" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:459.67953769372207%;top:-10.191752035723667%" scrolling="no" allowfullscreen allow="fullscreen"></iframe><nav aria-label="文章目录" class="chapter-links"><a href="#page-1" aria-label="网友讨论都有哪些？" style="left:1.8%;top:12.1%"></a><a href="#page-2" aria-label="这次涨价具体涨了多少？" style="left:33.3%;top:12.1%"></a><a href="#page-3" aria-label="为什么要调整票价？" style="left:64.8%;top:12.1%"></a><a href="#page-4" aria-label="本次价格是如何确定的？" style="left:1.8%;top:13.98%"></a><a href="#page-5" aria-label="未来这些收益会用在哪？" style="left:33.3%;top:13.98%"></a><a href="#page-6" aria-label="结尾" style="left:64.8%;top:13.98%"></a></nav><span class="chapter" id="page-1" aria-label="网友讨论都有哪些？" tabindex="-1" style="top:16.86367218282112%"></span><span class="chapter" id="page-2" aria-label="这次涨价具体涨了多少？" tabindex="-1" style="top:49.303913842920934%"></span></div>
+#map,#calc{scroll-margin-top:16px}#calc{margin-top:clamp(25px,4vw,46px)}.backline{display:flex;justify-content:flex-end;margin-top:10px}.backline a{font-size:14px;text-decoration:none;font-weight:650;padding:6px 3px}.backline a:hover{text-decoration:underline}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}#mapmessage{max-width:none;line-height:1.7}#any{font-weight:650}#activeRoute{display:flex;align-items:baseline;gap:3px 24px;flex-wrap:wrap;margin:5px 0 1px;font-size:14px}#activeRoute strong{color:#193f6e;overflow-wrap:anywhere}#calc{outline:none}#picked p b{white-space:nowrap}#result small{display:block}.canva{position:relative;overflow:hidden;overflow:clip;width:100%;margin:auto;isolation:isolate;background:#fcf7ec}.canva iframe{position:absolute;border:0;display:block;left:0;width:100%;margin:0;padding:0}body{background:#fcf7ec}#home{padding-block:clamp(18px,2.4vw,36px) clamp(18px,4vw,48px)}#map{scroll-margin-top:18px}</style><style>body{overflow-x:hidden}#hearing{background:#fcf7ec;scroll-margin-top:clamp(42px,8vw,92px)}#rest{background:#fcf7ec}.canva iframe{border:none}.canva{line-height:0}#home{padding-block:clamp(12px,1.5vw,22px)}</style><style>.chapter-links a{display:block;position:absolute;width:28.5%;height:1.65%;border-radius:6px;z-index:2;touch-action:manipulation}.chapter-links a:is(:hover,:focus-visible){outline:2px solid #556a35;background:#879b4622}.chapter{position:absolute;left:0;display:block;height:1px;width:1px;pointer-events:none;outline:none}.canva{overflow:clip}#hearing{padding:clamp(14px,2.2vw,32px) 0}#london{display:block;background:#fcf7ec;scroll-margin-top:clamp(8px,2vh,24px)}html:has(.chapter:target){scroll-behavior:auto}</style></head><body>
+<div id="opening" class="canva" style="aspect-ratio:1366/7614"><iframe title="一张地铁票背后的故事 · 开篇与票价比较" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:459.6795376937%;top:-19.3853427896%" scrolling="no" allowfullscreen allow="fullscreen"></iframe><nav aria-label="文章目录" class="chapter-links"><a href="#page-1" aria-label="网友讨论都有哪些？" style="left:1.8%;top:12.1%"></a><a href="#page-2" aria-label="这次涨价具体涨了多少？" style="left:33.3%;top:12.1%"></a><a href="#page-3" aria-label="为什么要调整票价？" style="left:64.8%;top:12.1%"></a><a href="#page-4" aria-label="本次价格是如何确定的？" style="left:1.8%;top:13.98%"></a><a href="#page-5" aria-label="未来这些收益会用在哪？" style="left:33.3%;top:13.98%"></a><a href="#page-6" aria-label="结尾" style="left:64.8%;top:13.98%"></a></nav><span class="chapter" id="page-1" aria-label="网友讨论都有哪些？" tabindex="-1" style="top:16.8636721828%"></span><span class="chapter" id="page-2" aria-label="这次涨价具体涨了多少？" tabindex="-1" style="top:49.3039138429%"></span></div>
 <main id="home">
 <section id="map" aria-label="上海地铁单程涨额地图"><div class="storynav"><b>选一个上班地点</b><div class="chips" id="dest"></div></div>
 <div class="sheet"><div class="maptools"><div class="legend"><b>单程多付</b><span><i style="background:#397d87"></i>不变</span><span><i style="background:#d8a036"></i>1 元</span><span><i style="background:#e06d3e"></i>2 元</span><span><i style="background:#ac2e56"></i>3 元</span></div>
@@ -34,7 +34,228 @@
 <p><a href="https://www.shanghai.gov.cn/gwk/search/content/f57b63885c514c829ee269ed589ab2b9" target="_blank" rel="noopener">上海市发改委基准票价</a> · <a href="https://www.jfdaily.com/sgh/detail?id=4099387" target="_blank" rel="noopener">申通地铁配套优惠</a> · <a href="https://www.thepaper.cn/newsDetail_forward_34600010" target="_blank" rel="noopener">计次票续购</a> · <a href="https://www.kankanews.com/detail/xMwLbB3p7yD" target="_blank" rel="noopener">最短路径说明</a> · <a href="https://ditu.amap.com/ssr/subway/shanghai-3100" target="_blank" rel="noopener">高德线网</a> · <a href="https://fgw.sh.gov.cn/25价格信息指南定稿.pdf" target="_blank" rel="noopener">旧版满额优惠</a> · <a href="https://sh.people.com.cn/n2/2026/1124/c176737-41759932.html" target="_blank" rel="noopener">新旧票价案例</a></p><p id="src"></p></details>
 
 </footer>
-<div id="cost" class="canva" style="aspect-ratio:1366/13961"><iframe title="运营成本与票价制定" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:250.69837404197406%;top:-63.47682830742784%" scrolling="no" allowfullscreen allow="fullscreen"></iframe><span class="chapter" id="page-3" aria-label="为什么要调整票价？" tabindex="-1" style="top:0%"></span><span class="chapter" id="page-4" aria-label="本次价格是如何确定的？" tabindex="-1" style="top:57.30248549530836%"></span></div>
+<div id="cost" class="canva" style="aspect-ratio:1366/8518"><iframe title="运营成本与伦敦票价故事引言" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:410.8945761916%;top:-112.2563982155%" scrolling="no" allowfullscreen allow="fullscreen"></iframe><span class="chapter" id="page-3" aria-label="为什么要调整票价？" tabindex="-1" style="top:0.0000000000%"></span><span class="chapter" id="page-4" aria-label="本次价格是如何确定的？" tabindex="-1" style="top:93.9187602724%"></span></div>
+<section id="london" aria-label="伦敦，谁来付车费？"></section>
+<script>(()=>{
+const root=document.getElementById("london").attachShadow({mode:"open"});
+root.innerHTML="<style>*{box-sizing:border-box} :host{--paper:#fcf7ec;--ink:#242721;--red:#bb412e;--green:#364931;--gold:#e8af46;--rule:#dcd4bf}\n:host{display:block;margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 \"Microsoft YaHei\",\"PingFang SC\",\"Noto Sans SC\",sans-serif}\nbutton,a,summary{color:inherit;cursor:pointer;touch-action:manipulation}button{font:inherit;background:none;border:0;padding:0}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #98702a;outline-offset:3px}\nmain{width:min(100%,984px,max(670px,calc(174svh - 489px)));margin:0 auto;padding:clamp(10px,2.2vh,26px) clamp(12px,2.7vw,32px) 16px}\nheader,nav,.brand,.side,.rail,.primary{display:flex;align-items:center}\nheader{justify-content:space-between;gap:8px;padding:0 1.4%;color:var(--green)}\n.brand{gap:.5em;font-size:clamp(16px,2.55vw,23px);font-weight:900;letter-spacing:.02em}.brand svg{width:1.6em}\n.side{font-size:clamp(11px,1.7vw,14px);gap:10px;letter-spacing:.06em;color:#716d5e}.side strong{font:900 1.25em Georgia;color:var(--ink)}\n#stage{position:relative;aspect-ratio:960/536;overflow:hidden;isolation:isolate;margin:6px 0 0;touch-action:pan-y pinch-zoom}\n.scene,.scene>svg{position:absolute;inset:0;width:100%;height:100%;display:block}\n.scene>svg{overflow:hidden}.scene{will-change:transform}.scene svg text{stroke:none;font-weight:800}\n.latin{font-family:Georgia,\"Times New Roman\",serif;font-weight:bold;font-style:italic}\n.num{font-family:\"Arial Black\",\"Franklin Gothic Heavy\",Impact,Arial,sans-serif;letter-spacing:-.04em;font-weight:900!important}\n.line{stroke:#282920;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}\n.paper{background:var(--paper)}.defs{position:absolute;width:0;height:0;overflow:hidden}\n.caption{position:relative;text-align:center;padding:clamp(10px,1.6vh,20px) 1.5% 2px}\n#caption{font-size:clamp(16px,2.5vw,22px);font-weight:600;line-height:1.65;text-wrap:balance;min-height:3.3em;display:flex;align-items:center;justify-content:center}\n#qual{font-size:clamp(11px,1.6vw,13px);color:#756e5d;margin-top:5px;letter-spacing:.02em;min-height:1.6em}\n.rail{padding:0 1.2%;gap:5px;margin:4px auto 6px}\n.rail button{position:relative;flex:1;height:30px;display:grid;align-items:center}\n.rail button:before,.rail button:after{content:\"\";position:absolute;width:100%;height:5px;background:#dedac9;border-radius:6px}\n.rail button:after{transform-origin:left;transform:scaleX(var(--p,0));background:#697a4f}\n.rail button[aria-current]:after{background:var(--red)}\n.rail button:hover:before{background:#c2bea5}\nnav{justify-content:center;gap:clamp(9px,2.8vw,25px);font-size:clamp(13px,1.8vw,16px);color:var(--green)}\nnav button{height:42px;white-space:nowrap;font-weight:700;min-width:2em;display:inline-flex;gap:6px;align-items:center;justify-content:center}\nnav button:disabled{opacity:.3;cursor:default}\nnav button:not(:disabled):hover{color:var(--red)}nav .primary,nav .primary:hover:not(:disabled){color:white;background:var(--green);border-radius:28px;padding:0 20px;min-width:7em}\nnav .primary:hover:not(:disabled){background:#55683c}\nnav svg{width:17px;height:17px}\ndetails{max-width:760px;margin:16px auto 0;font-size:13px;color:#676657}summary{width:fit-content;margin:auto;padding:3px 6px}details p{margin:.7em 0}details a{color:#3c624c;text-underline-offset:3px}\n@media(max-width:520px){main{padding:15px 9px}header{margin-bottom:14px}.caption{padding:12px 3% 0}#qual{font-size:11px}#caption{min-height:4.9em}.rail{gap:4px;padding:0 3%}nav{gap:14px}nav .primary{padding:0 12px;min-width:6em}nav svg{width:14px}nav button{gap:3px}details{padding:0 14px}.side{gap:6px}}\n@media(max-width:355px){nav{gap:8px}.side span{display:none}}\n#caption{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:3.4em;container-type:inline-size}\n#caption>span,#caption>strong{display:block;width:100%;text-align:center;text-wrap:nowrap;white-space:nowrap;font-size:min(1em,3.16vw);font-size:min(1em,3.64cqi);line-height:1.75}\n#caption>span{font-weight:500}#caption>strong{font-weight:800}\n@media(max-width:520px){#caption{min-height:4.95em}.caption{padding-inline:0}}\n#stage:focus-visible{outline:2px solid var(--green);outline-offset:1px}\n@media(max-width:355px){#caption{font-size:14px}.caption{padding-inline:0}}\n@media(min-width:600px) and (max-height:780px){main{width:min(100%,max(590px,calc(174svh - 564px)));padding-block:6px 8px}#caption{font-size:clamp(17px,2.5svh,20px)}details{margin-top:6px}}\n</style><svg class=\"defs\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><defs id=\"symbols\"></defs></svg>\n<main aria-label=\"伦敦公共交通票价的变化\">\n<header><div class=\"brand\"><svg viewBox=\"0 0 40 32\" aria-hidden=\"true\"><g fill=\"#c34832\"><rect x=\"1\" y=\"2\" width=\"34\" height=\"25\" rx=\"5\"/><path d=\"M34 12q5 0 5 8v7h-7z\"/></g><path stroke=\"#fcf7ec\" stroke-width=\"6\" stroke-dasharray=\"6 1.8\" d=\"M4 9h29m-29 11h23m3 0h6\"/><path d=\"M2 14h33\" stroke=\"#edb442\" stroke-width=\"2\"/><g fill=\"#29332c\"><circle cx=\"9\" cy=\"27\" r=\"4.5\"/><circle cx=\"30\" cy=\"27\" r=\"4.5\"/></g></svg>伦敦，谁来付车费？</div><div class=\"side\"><span>情景演绎</span><b id=\"counter\"></b></div></header>\n<div id=\"stage\" aria-label=\"伦敦票价故事\"></div>\n<div class=\"caption\"><div id=\"caption\" aria-live=\"polite\"></div><div id=\"qual\"></div></div>\n<div id=\"rail\" class=\"rail\" role=\"group\" aria-label=\"跳转到指定场景\"></div>\n<nav aria-label=\"动画播放\">\n<button id=\"prev\" aria-label=\"上一幕\"><svg viewBox=\"0 0 20 20\"><path d=\"M13 3L6 10l7 7\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\"/></svg>上一幕</button>\n<button id=\"play\" class=\"primary\"></button>\n<button id=\"next\" aria-label=\"下一幕\">下一幕<svg viewBox=\"0 0 20 20\"><path d=\"M7 3l7 7-7 7\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\"/></svg></button>\n<button id=\"reset\" aria-label=\"从头重播\"><svg viewBox=\"0 0 20 20\"><path d=\"M2 8a8 8 0 1 1 1 7M2 2v6h6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>重播</button>\n</nav>\n<details id=\"notes\"><summary>资料来源与说明</summary>\n<p>人物均为虚构，气泡里的话是根据史料改写的对白。三次百分比均为相对各次调价前的变化，涵盖伦敦公共交通，不能直接相加。票券和账单为示意图。</p>\n<p>票价与管理权变动见 <a href=\"https://api.parliament.uk/historic-hansard/commons/1982/feb/24/travel-concessions-london-bill\">英国议会记录（1982 年 2 月）</a>、<a href=\"https://api.parliament.uk/historic-hansard/commons/1983/dec/13/london-regional-transport-bill\">英国议会记录（1983 年 12 月）</a>及 <a href=\"https://www.legislation.gov.uk/ukpga/1984/32/enacted\">《1984 年伦敦区域交通法》</a>。布罗姆利区的诉讼见 <a href=\"https://www.bailii.org/uk/cases/UKHL/1981/7.html\">Bromley LBC v Greater London Council（1981 年 12 月 17 日）</a>。裁决针对当时的筹资和降价安排，公交补贴并未被一概禁止。</p>\n<p>运营成本、补贴和进城汽车数量取自 Fowler 与 Edwards 的 <a href=\"https://doi.org/10.1080/00076791.2023.2247343\">《Passengers, citizens, customers: London transport transformed 1977–1987》</a>，表 2 以 1987 年不变价计，表 1 统计每日驶入伦敦市中心的汽车。乘客从“市民”到“顾客”的转变是论文对管理理念的概括。</p>\n<p>地铁客流见 <a href=\"https://api.parliament.uk/historic-hansard/written-answers/2001/jul/11/london-underground\">英国议会 2001 年 7 月 11 日书面答复</a>。后两期客流按 1984/85、1985/86 年度列示，汽车数按自然年统计。两项指标各用自己的单位，仅作趋势对照，不能由此判定有多少人改乘汽车。</p>\n</details>\n</main>";
+'use strict';
+const $=s=>root.getElementById(s), ink='#252720',paper='#fcf7ec',red='#c34b35',teal='#295e60',gold='#eeb648',blue='#486da0',olive='#637645',cream='#fffcf1';
+const times=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+function g(x,y,s,k,extra=''){return '<g transform="translate('+x+' '+y+') scale('+s+')" '+extra+'>'+k+'</g>'}
+function t(x,y,s,v,c=ink,a='middle',cl=''){return '<text x="'+x+'" y="'+y+'" font-size="'+s+'" text-anchor="'+a+'" fill="'+c+'" class="'+cl+'">'+v+'</text>'}
+function path(d,f='none',s=ink,w=4,attr=''){return '<path d="'+d+'" fill="'+f+'" stroke="'+s+'" stroke-width="'+w+'" '+attr+'/>'}
+function rect(x,y,w,h,r,f,s='none',sw=4){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+f+'" stroke="'+s+'" stroke-width="'+sw+'"/>'}
+function dot(x,y,r,f,s='none',sw=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'" stroke="'+s+'" stroke-width="'+sw+'"/>'}
+function tilt(deg,k,cx=0,cy=0){return '<g transform="rotate('+deg+' '+cx+' '+cy+')">'+k+'</g>'}
+function act(k,mode='pop',delay=0,extra=''){return '<g data-a="'+mode+'" data-d="'+delay+'" '+extra+'>'+k+'</g>'}
+function use(id,x,y,s=1){return g(x,y,s,'<use href="#'+id+'"/>')}
+const rays=times(3,i=>tilt(i*31-31,path('M0 -12V-36','none',ink,6)));
+const windows=times(4,i=>rect(14+i*37,12,30,22,4,'#b7d6d0',ink,2.7)+rect(14+i*37,54,30,20,3,'#b7d6d0',ink,2.7)+dot(29+i*37,28,5,'#5a6961')+dot(29+i*37,69,5,'#5a6961'));
+const bus=rect(2,2,166,85,12,red,ink,4)+rect(156,43,26,44,7,red,ink)+windows+rect(161,50,15,19,3,cream,ink,2)+rect(9,39,145,10,2,'#ffe09c')+rect(140,9,22,25,3,ink)+t(151,29,19,'9',paper)+[35,147].map(x=>dot(x,87,16,ink)+dot(x,87,7,'#f1dfb8')).join('')+rect(176,74,8,8,2,gold);
+const tower=path('M0 272V94H-5V82H0L3 54L12 45L24 13L32 0L40 13L52 45L61 54L64 82H69V94H64V272Z','#dcba77','#857553',3)+path('M3 55L12 45L32 0L52 45L61 55Z','#698e87','#817758',3)+path('M-3 84H67M0 149H64M0 158H64M0 181H64M0 230H64M32 0V-16','none','#857553',3)+times(5,i=>rect(7+i*11,164,5,106,2,'#9c8b60'))+dot(32,119,26,cream,'#866837',4)+times(12,i=>tilt(i*30,path('M32 96v4','none','#655e44',2),32,119))+path('M20 109l12 10 7-17','none','#615838',3);
+const home=path('M0 160V55L22 35L32 3L42 35L62 55V160Z','#d5b478','#a18d64',2)+path('M0 56L32 9L62 56ZM9 37V14L15 5L19 31M44 37V14L50 5L54 45','#92aaa1','#957e55',2)+times(3,i=>rect(7+i*18,67,10,38,5,'#9e8a63')+rect(7+i*18,117,10,32,5,'#af9565'));
+$('symbols').innerHTML='<pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">'+dot(2,2,1.4,'#907f5960')+'</pattern><pattern id="stripe" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">'+rect(0,0,2,11,0,'#20261c23')+'</pattern><g id="bus">'+bus+'</g><g id="bigben">'+tower+'</g><g id="house">'+home+'</g>';
+function street(){
+return '<g opacity=".78">'+dot(730,270,192,'#f6e8bd')+dot(744,261,192,'url(#dots)')+path('M22 414Q178 382 303 402T576 398T940 386V468H22Z','#dfdcc1','none')+times(15,i=>use('house',15+i*62,275+(i%4)*10,1))+use('bigben',830,129,1.18)+use('bigben',103,215,.8)+'</g>'+rect(6,431,948,54,16,'#b0b6a0')+path('M9 431H951M15 485H945','none','#65705a',4)+path('M24 459H936','none',cream,4,'stroke-dasharray="39 29"')+act(use('bus',605,358,1.08),'drive',0);
+}
+function backdrop(){return dot(482,275,249,'#f8eac6')+dot(476,278,245,'url(#dots)')+path('M30 477Q448 462 930 476','none','#beab7d',3)}
+function person(who,x,y,scale=1,flip=false,face='talk',raise=false){
+const council=who==='c',rider=who==='p',borough=who==='b',judge=who==='j',manager=who==='m',skin=borough?'#aa6a47':rider?'#f5be8b':'#f2b584',coat=council?teal:rider?gold:borough?red:judge?'#373f42':blue,hair=borough?'#372822':manager?'#765242':ink;
+const body=path('M-106 231L-102 148Q-100 100 -58 91L-26 78L29 80L68 96Q106 109 107 153L112 231Z',coat)+path('M-103 228L-96 149L-78 127L-62 228Z','url(#stripe)','none')+path('M-63 158L-67 227M73 156L77 227','none',ink,4)+path('M-23 54L-26 89Q0 114 32 88L25 42Z',skin)+
+(rider?path('M-47 80Q-14 105 43 78L61 104Q18 143 -56 111Z',red)+path('M-11 123L-18 200L14 206L21 124M-16 180l31 4M-17 192l31 4',red)+path('M-76 100L-54 95L95 218L80 231Z','#795435'):judge?path('M-28 77Q-3 94 33 77L47 171L7 170L1 113L-1 170L-43 171Z',cream):
+path('M-35 82L4 213L44 82L10 96Z',cream)+path('M-25 78L-61 110L-36 120L-49 135L4 213ZM32 78L66 110L42 121L54 133L4 213Z',coat)+path('M-4 104L7 94L17 104L10 117L14 178L4 208L-6 174L2 117Z',council?red:gold,ink,2.5)+dot(57,141,10,cream,ink,2.5)+dot(57,141,5,council?red:teal))+path('M-106 231H113');
+const hand=path('M-24 -43L-32 -84Q-33 -109 -22 -114L-15 -86L-15 -127Q-13 -139 -5 -136L0 -102L3 -145Q8 -157 15 -146L15 -103L23 -134Q31 -139 33 -129L30 -91L40 -110Q53 -116 50 -101L44 -69Q41 -49 22 -40L22 -24L-19 -22Z',skin)+path('M-14 -86Q9 -81 3 -64M-4 -99L-6 -83','none',ink,3);
+const arm=raise?g(-80,118,1,act(tilt(-28,path('M-20 35Q-53 11 -48 -39L-34 -79L21 -76L26 -6Q54 -9 69 21L37 67Q8 60 -20 35Z',coat)+path('M-35 -77L-32 -97L15 -96L22 -75Z',cream)+g(-7,-72,.79,hand)+dot(-28,-55,4,cream)),'wave',0,'style="transform-origin:0px 12px"')):'';
+const backHair=borough?times(9,i=>dot(-5+Math.cos(i*.62+1)*59,-28+Math.sin(i*.62+1)*59,32,hair,ink,3)):rider?path('M-65 5Q-96 -42 -53 -84Q34 -121 63 -42L40 89L-86 84Q-104 45 -65 5',hair):'';
+const head=backHair+path('M-53 -22Q-48 -78 15 -66Q57 -63 58 -12L61 35Q58 74 20 76L-13 74Q-51 69 -57 22Z',skin)+dot(-51,17,16,skin,ink,4)+path('M-56 17Q-50 10 -45 20','none',ink,3)+
+(council?path('M-50 4L-33 -1L-27 -34Q18 -18 61 -43Q77 -62 64 -83L44 -75Q30 -95 -5 -86Q-57 -86 -53 -49Q-80 -39 -50 4',hair)+path('M-32 -61Q-15 -80 21 -67M-22 -50Q1 -61 27 -57','none','#777966',4)
+:rider?path('M-54 8L-39 -4L-33 -31Q-8 -22 5 -54Q38 -20 65 -32Q58 -80 12 -78Q-53 -87 -54 8Z',hair)+path('M-77 -40C-92 -85 -52 -111 -17 -111Q41 -107 62 -64L65 -46Z',teal)+path('M-71 -48Q-33 -78 42 -65L67 -60Q81 -44 67 -36Q-8 -54 -66 -23Q-82 -28 -71 -48',teal)+dot(-37,-108,15,teal,ink,4)+path('M-49 -38L-54 -51M-36 -43L-41 -57M-22 -46L-25 -60M-10 -48L-14 -63','none','#78a399',3)
+:judge?times(6,i=>dot(-70+i*25,-80+Math.pow(i-2.9,2)*4,23,cream,ink,4))+times(4,i=>dot(-56,-20+i*26,20,cream,ink,4)+path('M-66 '+(-16+i*26)+'q-4 -14 12 -11q10 4 4 11','none','#98896f',3))
+:borough?times(5,i=>dot(-51+i*22,-46-Math.sin(i)*17,21,hair,hair,3))+dot(-49,32,9,gold,ink,3)
+:path('M-46 6L-27 -11L-29 -42Q24 -22 69 -48Q75 -77 35 -77Q-63 -92 -63 -39Z',hair));
+const eyes=act((council||manager?dot(-9,3,20,'#fff5e5',ink,4)+dot(40,3,19,'#fff5e5',ink,4)+path('M11 1L20 0M-30 2L-50 -3'): '')+dot(-4,3,4.8,ink)+dot(45,2,4.8,ink),'blink',0,'style="transform-origin:0px 2px"');
+const eyebrows=face==='shock' ? path('M-21 -18Q-13 -36 1 -26M34 -25Q47 -35 56 -22') : face==='mad'?path('M-27 -22L1 -11M34 -11L54 -24','none',ink,6):path('M-20 -22Q-12 -28 1 -24M34 -24Q44 -29 52 -22','none',ink,5);
+const mouth=face==='shock'?dot(21,46,12,ink):face==='mad'?path('M2 48Q16 38 34 46','none',ink,5):act(path('M-1 40Q19 47 39 36Q32 64 14 57Q3 53 -1 40Z',ink)+path('M10 51Q20 46 29 51Q21 61 10 51Z','#e08062','none'),'talk',0,'style="transform-origin:16px 42px"');
+const details=eyebrows+eyes+path('M19 7L27 23L17 25','none',ink,3.2)+dot(-22,28,8,'#d776546e')+mouth+(council?path('M17 30Q-1 20 -11 38Q-3 45 18 36Q37 44 45 35Q35 21 17 30Z',ink):'');
+return g(x,y,scale,'<g class="line" transform="scale('+(flip?-1:1)+' 1)">'+arm+body+act(head+details,'nod',0,'style="transform-origin:0px 75px"')+'</g>');
+}
+function podium(x,y,s,label){
+return g(x,y,s,'<g class="line">'+path('M119 0Q106 -77 72 -76','none',ink,6)+tilt(24,rect(50,-86,44,17,8,ink)+path('M59 -84v12','none','#cecebb',4),73,-76)+path('M-147 4H147L130 113H-130Z','#af7042')+rect(-155,-6,310,19,4,'#e8af62',ink)+rect(-120,23,240,73,3,'#854932',ink,3)+rect(-109,30,218,57,3,cream,ink,3)+t(0,70,31,label)+'</g>')
+}
+function say(x,y,w,h,lines,tail=0.26,bg=cream,sz=33,angle=0,delay=.35){
+const m=w*tail,side=tail>.5?1:-1;
+let d='M27 0H'+(w-27)+'Q'+w+' 0 '+w+' 29V'+(h-29)+'Q'+w+' '+h+' '+(w-27)+' '+h+'H'+(m+21)+'l'+(side*37-21)+' 37L'+(m-22)+' '+h+'H26Q0 '+h+' 0 '+(h-29)+'V26Q0 0 27 0Z';
+return g(x,y,1,tilt(angle,act(g(5,7,1,path(d,ink,ink,2))+path(d,bg,ink,4.5)+lines.map((l,i)=>t(w/2,h/2+sz*.34+sz*1.3*(i-(lines.length-1)/2),sz,l)).join(''),'pop',delay),w/2,h/2))
+}
+function audience(){
+return times(9,i=>{let x=i*116+15,y=522+(i%3)*10;return g(x,y,1,path('M-80 62Q-63 1 -26 0L23 0Q64 8 80 53Z',i%2?'#6b806b':'#334e4d')+dot(0,-6,37,i%3?'#44382d':ink,ink,4)+path('M-23 -30Q-12 -40 2 -37','none','#ffffff42',5))})
+}
+function intro(){
+return street()+g(299,0,1,act(person('c',0,239,1.08,false,'talk',true)+podium(0,380,1.18,'大伦敦议会'),'rise',0))+
+g(487,18,1,tilt(-5,act(path('M8 104L56 77L31 22L119 43L156 2L214 29L291 0L315 47L405 27L385 82L448 121L389 151L415 209L328 201L296 244L237 213L165 247L120 210L66 239L81 189L-27 222L37 147Z',ink,ink,5)+g(-6,-7,1,path('M8 104L56 77L31 22L119 43L156 2L214 29L291 0L315 47L405 27L385 82L448 121L389 151L415 209L328 201L296 244L237 213L165 247L120 210L66 239L81 189L-27 222L37 147Z',gold,ink,5))+t(210,113,80,'Fares',ink,'middle','latin')+t(214,185,91,'Fair!!','#a93329','middle','latin'),'pop',.42),220,128))+
+g(65,224,.80,tilt(-52,rays))+audience()
+}
+function ticket(value,down){
+let f=down?'#bed0e6':'#f7c25d',c=down?'#224f74':'#a93223';
+return g(0,0,1,'<g class="line">'+rect(8,10,451,205,12,ink)+rect(0,0,451,205,12,f,ink,5)+rect(12,12,427,181,7,'none',ink,2.4)+rect(370,15,65,175,0,'url(#stripe)')+path('M364 0V205','none',ink,3,'stroke-dasharray="8 8"')+dot(364,0,10,paper,ink)+dot(364,205,10,paper,ink)+t(183,52,26,'公共交通票价')+g(65,125,1,act(tilt(down?0:180,path('M-15 -42H15V0H36L0 39L-36 0H-15Z',c,c,3)),'bounce',0))+t(223,161,111,value,c,'middle','num')+tilt(-90,t(403,114,22,'LONDON',ink,'middle','num'),403,105)+'</g>')
+}
+function fares(i){
+let up=i===5,again=i===7;
+return street()+person('p',202,309,.94,false,up?'shock':'talk')+
+say(23,37,375,118,up?['等等，','快翻倍了？！']:again?['这回，','能便宜多久？']:['今天坐车，','少掏三成！'],.65,cream,36,-4,.15)+
+g(433,120,1.08,tilt(up?5:-5,act(ticket(up?'96%':again?'25%':'32%',!up),up?'rise':'drop',.5),220,110))+
+g(333,246,1,tilt(44,rays))+rect(58,485,280,46,7,ink)+t(198,518,27,'通勤乘客',cream)
+}
+function dispute(){
+return backdrop()+person('c',186,279,.92,false,'shock')+person('b',768,279,.92,true,'mad')+podium(186,408,.91,'大伦敦议会')+podium(768,408,.91,'布罗姆利区')+
+say(24,47,353,99,['从地方税里补。'],.37,'#e3eedb',34,-3,.1)+say(462,17,474,131,['我们区没地铁站，','也得掏这笔钱？'],.73,cream,36,3,1.05)+
+g(406,221,1,act(tilt(-10,rect(6,7,156,201,4,ink)+rect(0,0,156,201,4,cream,ink,4)+t(78,48,30,'税单')+path('M20 65H136M20 157H136M20 175H103','none',ink,3)+t(77,137,78,'£',red,'middle','latin'),78,100),'toss',.48))+g(581,198,.86,tilt(47,rays))+g(353,245,.86,tilt(-60,rays))
+}
+function verdict(){
+return backdrop()+g(0,0,1,person('j',206,283,1.02,false,'mad')+podium(206,407,1.01,'英国上议院'))+say(34,25,373,113,['这份征税方案，','不能照办。'],.32,cream,33,-2,.25)+
+g(495,38,1,tilt(6,rect(8,8,342,442,4,'#ae9468')+rect(0,0,342,442,4,cream,ink,4)+t(171,53,27,'GLC  /  1981',teal,'middle','num')+t(171,112,51,'Fares Fair',ink,'middle','latin')+t(171,163,32,'补充征税方案')+times(8,i=>rect(36,193+27*i,i%3===2?173:266,6,1,'#d8ccab'))+
+act(tilt(-19,rect(-29,202,395,123,8,cream,red,8)+rect(-20,211,377,105,5,'none',red,3)+t(169,289,65,'裁定违法',red),171,261),'stamp',1.2),170,220))+act(g(865,173,1,tilt(54,rays)),'pop',1.26)
+}
+function final(){
+return street()+person('c',173,286,.96,false,'mad')+person('m',783,286,.96,true)+podium(173,412,.9,'大伦敦议会')+podium(783,412,.9,'新管理机构')+
+say(26,28,361,113,['乘客是市民，','得坐得起。'],.33,'#e0ead4',34,-3,.1)+
+say(535,24,391,117,['也是顾客，','服务要值这个价。'],.72,cream,33,3,1.35)+
+g(474,277,1,act(tilt(-6,rect(-132,-77,264,154,10,ink)+rect(-138,-85,264,154,10,gold,ink,4)+t(-5,-34,33,'管理权')+path('M-81 -4H38V-21L80 13L38 47V31H-81Z',teal,ink,3)),'pass',.48))
+}
+function chartOne(){
+let cost=[705,779,920,943,881,847,936,1071,964,1101],sub=[77,156,346,292,215,142,200,333,295,392];
+let X=i=>91+83*i,Y=v=>429-v*.242;
+function series(data,color,d){
+const pts=data.map((v,i)=>[X(i),Y(v)]);
+return act(path('M'+pts.join(' L'),'none',color,7,'pathLength="1" stroke-dasharray="1"'),'trace',d)+pts.map(([x,y],i)=>act(dot(x,y,7,cream,color,4),'pop',d+i*.31)).join('')+
+act(t(940,Y(data[9])+9,29,(data[9]/100).toFixed(2),color,'end'),'pop',d+2.8)
+}
+return rect(0,0,960,536,0,paper)+g(0,0,1,t(30,51,35,'伦敦公交与地铁的账本',ink,'start')+t(31,96,24,'亿英镑 · 1987 年不变价','#716650','start'))+
+g(566,25,1,act(rect(0,0,368,77,36,'#f5e6bb')+t(184,50,30,'车票便宜了，谁补差价？'),'pop',.15))+
+times(4,i=>path('M84 '+Y(400*i)+'H853','none','#cdc7b2',2,'stroke-dasharray="6 7"')+t(65,Y(400*i)+10,26,4*i,'#746e5c','end'))+
+times(10,i=>t(X(i),469,24,1973+i,'#514c3e'))+
+series(cost,blue,.55)+series(sub,'#b36614',1.02)+
+dot(305,515,9,blue)+t(325,524,28,'运营成本',ink,'start')+dot(544,515,9,'#b36614')+t(564,524,28,'政府补贴',ink,'start')
+}
+function chartTwo(){
+const cars=[199,235,193,206,212],tube=[541,498,563,672,732],years=['1981','1982','1983','1984/85','1985/86'],X=i=>292+i*145;
+function row(values,labels,lo,hi,bottom,color,name,unit,delay){
+const point=values.map((v,i)=>[X(i),bottom-(v-lo)/(hi-lo)*115]);
+return t(25,bottom-79,32,name,color,'start')+t(25,bottom-35,24,unit,'#6b644f','start')+
+path('M239 '+(bottom+15)+'H930','none','#d6cdb6',2)+
+act(path('M'+point.join(' L'),'none',color,6,'pathLength="1" stroke-dasharray="1"'),'trace2',delay)+
+point.map(([x,y],i)=>act(dot(x,y,i===1?11:8,cream,color,5)+t(x,y-19,29,values[i],color),'pop',delay+i*.55)+t(x,bottom+49,24,labels[i],ink)).join('')
+}
+return rect(373,9,128,515,18,'#f7e5b6')+t(25,55,36,'同一年',ink,'start')+t(437,47,31,'1982',ink)+t(933,48,27,'两条线，两个方向',ink,'end')+row(tube,years,470,755,218,'#b44a2c','地铁年客流','百万乘次',.4)+row(cars,years.map(y=>y.slice(0,4)),180,254,457,blue,'每日进城汽车','千辆 · 伦敦市中心',.75)+
+act(g(164,45,.75,path('M11 -10L42 19M42 -2V19H21','none',red,8)),'pop',1)+act(g(164,316,.75,path('M11 19L42 -10M42 9V-10H21','none',blue,8)),'pop',1.4)
+}
+const scenes=[
+['1981','大伦敦议会（GLC）推出 Fares Fair，让人人都坐得起公交。','英国议会记录 · 1982 年 2 月 24 日',intro,7.8,'议员举手，身旁弹出 Fares Fair！'],
+['1981 · 10 月','公共交通票价平均下调 32%。','英国议会记录 · Fowler 与 Edwards，表 2',()=>fares(1),7.5,'乘客接过降价 32% 的车票'],
+['','可回头看这十年，运营成本总体在涨。\n大伦敦议会打算用地方税补贴票价。可这笔钱，该由谁来出？','Fowler 与 Edwards，表 2 · 1973—1982 年',chartOne,11,'运营成本从 7.05 亿升至 11.01 亿英镑，政府补贴从 0.77 亿升至 3.92 亿英镑，期间均有波动。'],
+['1981','外伦敦的布罗姆利区议会不服，把大伦敦议会告上了法庭。','布罗姆利区诉大伦敦议会案 · 1981 年',dispute,8,'布罗姆利区质疑本区没有地铁站，为何也要承担这笔税款。'],
+['1981 · 12 月','英国上议院裁定，这次为降价而追加征税的安排违法。','英国上议院判决 · 1981 年 12 月 17 日',verdict,7,'法官宣判，征税方案被盖上红印。'],
+['1982 · 3 月','伦敦公共交通票价在降价后的基础上又涨了 96%，几乎翻了一倍。','Fowler 与 Edwards，伦敦交通史研究',()=>fares(5),7.5,'同一位乘客吃惊地看到票价几乎翻倍。'],
+['','和上年相比，1982 年地铁少了 4300 万乘次，每天进城的汽车却多了 3.6 万辆。','英国议会客流统计 · Fowler 与 Edwards，表 1',chartTwo,9.5,'1981 至 1982 年地铁客流从 5.41 亿降到 4.98 亿乘次，日进城汽车从 19.9 万辆增至 23.5 万辆。'],
+['1983 · 5 月','为缓解高票价带来的压力，大伦敦议会再次调低票价，这回降了约 25%。','英国议会记录 · 1983 年 12 月 13 日',()=>fares(7),8,'车票再度降价，乘客问这次能便宜多久。'],
+['1984 · 6 月','中央政府接管伦敦公共交通。新成立的伦敦区域交通局（LRT）更看重成本与市场需求。','《1984 年伦敦区域交通法》 · Fowler 与 Edwards',final,10,'交通管理权转移。站在台上的两个人，一个关心市民能否负担，一个关心服务是否值回票价。']
+];
+function stampYear(i){
+const v=scenes[i][0];if(!v)return '';
+
+let xy=i===0?[48,71]:i===4?[653,494]:[490,70];
+if(i===3||i===8)xy=[461,120];
+if(i===0)return t(xy[0],xy[1],72,'1981',ink,'start','num')+path('M47 85L211 80','none',red,6);
+if(i===3||i===8)return g(i===3?423:456,76,i===3?.67:.84,tilt(-8,rect(-59,-24,118,48,3,teal)+t(0,10,31,v.slice(0,4),cream,'middle','num')));
+if(i===4)return rect(560,450,258,63,4,teal)+t(689,492,33,v,cream);
+return t(652,65,44,v,ink)+path('M517 80h267','none',red,5);
+}
+const motions={
+pop:[[{opacity:0,transform:'scale(.55)'},{opacity:1,transform:'scale(1.055)',offset:.72},{opacity:1,transform:'scale(1)'}],.46],
+stamp:[[{opacity:0,transform:'scale(2.3)'},{opacity:1,transform:'scale(.96)',offset:.68},{opacity:1,transform:'scale(1)'}],.4],
+wave:[[{transform:'rotate(-6deg)'},{transform:'rotate(12deg)'},{transform:'rotate(-6deg)'}],1.75,true],
+blink:[[{transform:'scaleY(1)'},{transform:'scaleY(1)',offset:.91},{transform:'scaleY(.05)',offset:.957},{transform:'scaleY(1)'}],3.25,true],
+nod:[[{transform:'rotate(-2deg)'},{transform:'rotate(3deg)'},{transform:'rotate(-2deg)'}],2.3,true],
+talk:[[{transform:'scaleY(1)'},{transform:'scaleY(.25)'},{transform:'scaleY(.82)'},{transform:'scaleY(.35)'},{transform:'scaleY(1)'}],.66,4],
+trace:[[{strokeDashoffset:'1'},{strokeDashoffset:'0'}],2.79],
+trace2:[[{strokeDashoffset:'1'},{strokeDashoffset:'0'}],2.2],
+drive:[[{transform:'translateX(-830px)'},{transform:'translateX(385px)'}],9.4,true],
+toss:[[{transform:'translate(-210px,57px) rotate(-33deg)',opacity:0},{transform:'translate(14px,-28px) rotate(10deg)',opacity:1},{transform:'none',opacity:1}],1.2],
+pass:[[{transform:'translateX(-230px) rotate(-12deg)',opacity:0},{transform:'translateX(-92px)',opacity:1,offset:.28},{transform:'translateX(88px) rotate(7deg)',offset:.70},{transform:'none'}],2.5],
+rise:[[{transform:'translateY(220px)',opacity:0},{transform:'translateY(-7px)',opacity:1,offset:.78},{transform:'none'}],.64],
+drop:[[{transform:'translateY(-175px)',opacity:0},{transform:'translateY(12px)',opacity:1,offset:.75},{transform:'none'}],.65],
+bounce:[[{transform:'translateY(-5px)'},{transform:'translateY(6px)'},{transform:'translateY(-5px)'}],.9,true]
+};
+const stage=$('stage'), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let index=0,elapsed=0,playing=!reduced,finished=false,now=performance.now(),active,animations=[],switches=[],inView=!('IntersectionObserver' in window);
+const stepButtons=scenes.map((sc,i)=>{let b=document.createElement('button');b.title=(i+1)+' · '+sc[5];b.setAttribute('aria-label',b.title);b.onclick=()=>jump(i);$('rail').appendChild(b);return b});
+function running(){return playing&&!document.hidden&&inView}
+let tid=0;
+function status(){
+ cancelAnimationFrame(tid);if(running())tid=requestAnimationFrame(animate);
+$('play').innerHTML='<svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="'+(playing?'M3 2h4v14H3zM11 2h4v14h-4z':'M3 1l13 8-13 8Z')+'"/></svg>'+(playing?'暂停':finished?'再看一次':'播放');
+$('prev').disabled=!index;$('next').disabled=index===scenes.length-1;
+animations.forEach(a=>{if(a.playState!=='finished')running()?a.play():a.pause()});now=performance.now()
+}
+function jump(i){
+if(i<0||i>=scenes.length)return;
+const dir=i<index?-1:1,old=active;
+switches.forEach(a=>a.cancel());switches=[];
+for(const child of [...stage.children])if(child!==old)child.remove();
+animations.forEach(a=>{if(a.playState==='running')a.pause()});animations=[];
+index=i;elapsed=0;finished=false;
+let [date,caption,ref,draw,seconds,desc]=scenes[i];
+let el=document.createElement('div');el.className='scene paper';
+el.innerHTML='<svg viewBox="0 0 960 536" role="img" aria-label="'+date+' '+desc+'" stroke-linecap="round" stroke-linejoin="round">'+draw()+stampYear(i)+'</svg>';
+stage.appendChild(el);active=el;
+if(old){
+old.setAttribute('aria-hidden','true');
+if(!reduced&&old.animate){const opt={duration:615,fill:'both',easing:'cubic-bezier(.62,.05,.22,1)'};
+switches=[old.animate([{transform:'none'},{transform:'translateX('+(-100*dir)+'%)'}],opt),el.animate([{transform:'translateX('+(100*dir)+'%)'},{transform:'none'}],opt)];switches[0].onfinish=()=>old.remove()}else old.remove()
+}
+if(!reduced&&el.animate)el.querySelectorAll('[data-a]').forEach(o=>{
+const mode=o.dataset.a,[frames,dur,loop]=motions[mode];if(!o.style.transformOrigin){o.style.transformBox='fill-box';o.style.transformOrigin='center'}
+let a=o.animate(frames,{duration:dur*1000,delay:+o.dataset.d*1000+(old?330:0),fill:'both',easing:mode.startsWith('trace')||mode==='drive'?'linear':'ease-in-out',iterations:loop===true?Infinity:loop||1});
+if(!playing){if(loop!==true)a.finish();else{a.currentTime=mode==='drive'?6800:300;a.pause()}}
+animations.push(a);
+});
+if(i===2){
+  const [top,bottom]=caption.split('\n');
+  const introLine=document.createElement('span'),questionLine=document.createElement('strong');
+  introLine.textContent=top;questionLine.textContent=bottom;
+  $('caption').replaceChildren(introLine,questionLine);
+}else $('caption').textContent=(date?date.replace(' · ',' 年 ') + (date.includes('月')?'':' 年')+'，':'')+caption;
+$('qual').textContent='资料来源 · '+ref;
+$('counter').innerHTML='<strong>0'+(i+1)+'</strong> / 09';
+stepButtons.forEach((b,j)=>{if(i===j)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.style.setProperty('--p',j<i?1:0)});
+status()
+}
+function toggle(){if(finished){playing=true;jump(0)}else{playing=!playing;status()}}
+$('play').onclick=toggle;$('prev').onclick=()=>jump(index-1);$('next').onclick=()=>jump(index+1);
+$('reset').onclick=()=>{playing=true;jump(0)};
+$('notes').ontoggle=()=>{if($('notes').open){playing=false;status()}};
+$('notes').querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+let touch;
+stage.addEventListener('pointerdown',e=>{touch=[e.clientX,e.clientY]});
+stage.addEventListener('pointercancel',()=>touch=null);
+stage.addEventListener('pointerup',e=>{if(!touch)return;const dx=e.clientX-touch[0],dy=e.clientY-touch[1];touch=null;if(Math.abs(dx)>42&&Math.abs(dx)>1.5*Math.abs(dy))jump(index+(dx<0?1:-1));else if(Math.abs(dx)+Math.abs(dy)<9)toggle()});
+stage.style.cursor='pointer';
+root.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.closest('details'))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();jump(index+(e.key==='ArrowLeft'?-1:1))}else if(e.code==='Space'&&!e.target.closest('button')){e.preventDefault();toggle()}});
+document.addEventListener('visibilitychange',status);
+if('IntersectionObserver'in window)new IntersectionObserver(([r])=>{inView=r.isIntersecting && r.intersectionRatio>=0.48;status()},{threshold:[0,0.48]}).observe(stage);
+function animate(ms){
+if(running()){
+elapsed+=Math.max(0,Math.min(ms-now,200));
+const p=Math.min(elapsed/(scenes[index][4]*1000),1);
+stepButtons[index].style.setProperty('--p',p);
+if(p===1){if(index<scenes.length-1){jump(index+1);return}else{finished=true;playing=false;status()}}
+}
+now=ms;if(running())tid=requestAnimationFrame(animate)
+}
+jump(0);
+})();</script>
+<div id="policy" class="canva" style="aspect-ratio:1366/3707"><iframe title="从市民到顾客与上海票价制定" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:944.1596978689%;top:-502.5087671972%" scrolling="no" allowfullscreen allow="fullscreen"></iframe></div>
 <section id="hearing" aria-label="本次听证会票价制定流程"></section>
 <script>(()=>{const host=document.getElementById("hearing"),root=host.attachShadow({mode:"open"});root.innerHTML="<style>\n*{box-sizing:border-box}\n:host{display:block;background:#fcf7ec;color:#252720;font-family:\"Microsoft YaHei\",\"PingFang SC\",sans-serif;line-height:1.25}\nmain{margin:auto;width:min(100%,1000px,max(540px,calc(125svh - 228px)));padding:0}\nfigure{margin:0;aspect-ratio:5/4;position:relative}\nvideo,img{position:absolute;inset:0;display:block;width:100%;height:100%}\n[hidden]{display:none}\nnav{display:flex;align-items:center;justify-content:center;gap:clamp(6px,2vw,24px);padding:9px 5px 16px}\nbutton{cursor:pointer;min-height:44px;font-family:inherit;font-size:clamp(15px,2.7vw,18px);font-weight:600;border-radius:40px;padding:.7em 1.15em;border:1px solid #ac9f93;color:#394928;background:transparent}\nbutton:disabled{opacity:.4;cursor:default}\nbutton:focus-visible{outline:3px solid #a84d12;outline-offset:3px}\n#next{background:#3d5127;color:#fff9ef;border-color:#3d5127}\n#again{border:none}\nbutton:active:not(:disabled){transform:translateY(2px)}\n@media(hover:hover){button:hover:not(:disabled){background:#fff9ef}#next:hover{background:#506b29}}\n.smallcopy{display:none}@media(max-width:570px){figure{aspect-ratio:1440/910;overflow:hidden}video,img{height:auto;aspect-ratio:5/4}.smallcopy{display:block;color:#131313;font-size:15px;padding:8px 16px 4px;text-align:center;line-height:1.65;text-wrap:pretty}.smallcopy small{display:block;color:#5d5a50;font-size:11px;margin-top:6px}nav{padding-bottom:18px;gap:4px}button{padding:9px 12px}}</style><main>\n<figure aria-live=\"polite\">\n<img id=\"still\" alt=\"\">\n<video id=\"clip\" playsinline muted preload=\"auto\" hidden aria-hidden=\"true\"></video>\n</figure><div class=\"smallcopy\" aria-hidden=\"true\"><span id=\"subtitle\"></span><small id=\"source\"></small></div>\n<nav aria-label=\"控制动画\">\n<button id=\"prev\">← 上一幕</button>\n<button id=\"again\">↻ 重播</button>\n<button id=\"next\">下一幕 →</button>\n</nav>\n</main>\n";
 
@@ -70,7 +291,7 @@ root.addEventListener('keydown',e=>{
 let started=false;const start=()=>{if(!started&&serial===0){started=true;show(0)}};img.src='data:image/png;base64,'+stills[0];img.alt='第一幕。'+lines[0];prev.disabled=true;el('subtitle').textContent=lines[0].split('。')[0]+'。';el('source').textContent='上海市政府网 · 2026 年票价听证方案';if('IntersectionObserver' in window){let observer=new IntersectionObserver(rows=>{if(rows[0].isIntersecting){observer.disconnect();start()}},{threshold:0.34});observer.observe(host)}else start();
 
 })();</script>
-<div id="rest" class="canva" style="aspect-ratio:1366/11121"><iframe title="新加坡、日本与上海地铁服务" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:314.7198992896322%;top:-207.7331175254024%" scrolling="no" allowfullscreen allow="fullscreen"></iframe><span class="chapter" id="page-5" aria-label="未来这些收益会用在哪？" tabindex="-1" style="top:38.692563618379644%"></span><span class="chapter" id="page-6" aria-label="结尾" tabindex="-1" style="top:66.86449060336301%"></span></div>
+<div id="rest" class="canva" style="aspect-ratio:1366/11189"><iframe title="新加坡、日本与上海地铁服务、结语和参考资料" data-url="https://www.canva.cn/design/DAHdkrvQT0U/j8GF1GaooyvTOXi7xNsavQ/view?embed" style="height:312.8072213781%;top:-199.6156939852%" scrolling="no" allowfullscreen allow="fullscreen"></iframe><span class="chapter" id="page-5" aria-label="未来这些收益会用在哪？" tabindex="-1" style="top:39.0606846009%"></span><span class="chapter" id="page-6" aria-label="结尾" tabindex="-1" style="top:67.0613995889%"></span></div>
 <script>(function run(lines,pos){
 function engine(ls){
  const G=new Map(), L=new Map()
